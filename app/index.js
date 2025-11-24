@@ -11,6 +11,8 @@ export default function HomeScreen() {
         <Button title="Iniciar Sesión" />
       </Link>
 
+      <View style={{ height: 12 }} />
+
       <Link href="/eventos" asChild>
         <Button title="Ver Eventos" />
       </Link>
